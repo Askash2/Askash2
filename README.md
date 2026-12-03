@@ -7,8 +7,8 @@
 
 <h3 align="center">Competition Platforms</h3>
 
-<p align="center">
-  <a href="https://www.kaggle.com/username">
-    <img src="https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle Profile"/>
-  </a>
-</p>
+![Kaggle](https://road-to-kaggle-grandmaster.vercel.app/api/simple/sulimovalexandr)
+
+![Competition](https://road-to-kaggle-grandmaster.vercel.app/api/badges/sulimovalexandr/competition)
+![Dataset](https://road-to-kaggle-grandmaster.vercel.app/api/badges/sulimovalexandr/dataset)
+![Notebook](https://road-to-kaggle-grandmaster.vercel.app/api/badges/sulimovalexandr/notebook)
