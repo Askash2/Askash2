@@ -2,7 +2,7 @@
 
 <p align="center">
   <img
-    src="./assets/leetcode-stats.svg"
+    src="./widgets/leetcode/assets/leetcode-stats.svg"
     alt="LeetCode Statistics"
     width="100%"
   />
