@@ -1,0 +1,442 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-label="LeetCode statistics for askashh">
+<title>LeetCode statistics: askashh</title>
+<rect x="0.5" y="0.5" width="999" height="429" rx="10" fill="#0D1117" stroke="#30363D"/>
+<text x="32" y="52" font-size="22" fill="#FFA116" font-family="Segoe UI, Ubuntu, Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700">LeetCode</text>
+<text x="144" y="52" font-size="22" fill="#F0F6FC" font-family="Segoe UI, Ubuntu, Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="600" id="username">askashh</text>
+<text x="968" y="52" font-size="16" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" text-anchor="end" id="rank">Rank #35,685</text>
+<g id="solved">
+<circle cx="102" cy="152" r="58" fill="none" stroke="#161B22" stroke-width="8"/>
+<circle cx="102" cy="152" r="58" fill="none" stroke="#FFA116" stroke-width="8" stroke-linecap="round" stroke-dasharray="88.9 364.4" transform="rotate(-90 102 152)"/>
+<text x="102" y="158" font-size="28" fill="#F0F6FC" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-weight="700" text-anchor="middle" id="total-solved">1,007</text>
+<text x="102" y="178" font-size="11" fill="#8B949E" font-family="Segoe UI, Ubuntu, Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle" letter-spacing="1.5">SOLVED</text>
+<text x="222" y="117" font-size="15" fill="#00B8A3" font-family="Segoe UI, Ubuntu, Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="600">Easy</text>
+<rect x="312" y="108" width="526" height="8" rx="4" fill="#161B22"/><rect x="312" y="108" width="153.28" height="8" rx="4" fill="#00B8A3"/>
+<text x="968" y="117" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" fill="#F0F6FC" text-anchor="end" class="diff-count">285<tspan fill="#8B949E"> / 978</tspan></text>
+<text x="222" y="157" font-size="15" fill="#FFC01E" font-family="Segoe UI, Ubuntu, Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="600">Medium</text>
+<rect x="312" y="148" width="526" height="8" rx="4" fill="#161B22"/><rect x="312" y="148" width="130.34" height="8" rx="4" fill="#FFC01E"/>
+<text x="968" y="157" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" fill="#F0F6FC" text-anchor="end" class="diff-count">534<tspan fill="#8B949E"> / 2155</tspan></text>
+<text x="222" y="197" font-size="15" fill="#FF375F" font-family="Segoe UI, Ubuntu, Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="600">Hard</text>
+<rect x="312" y="188" width="526" height="8" rx="4" fill="#161B22"/><rect x="312" y="188" width="99.29" height="8" rx="4" fill="#FF375F"/>
+<text x="968" y="197" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" fill="#F0F6FC" text-anchor="end" class="diff-count">188<tspan fill="#8B949E"> / 996</tspan></text>
+</g>
+<line x1="32" y1="240" x2="968" y2="240" stroke="#30363D" stroke-width="1"/>
+<g id="contest">
+<text x="32" y="274" font-size="12" fill="#8B949E" font-family="Segoe UI, Ubuntu, Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="600" letter-spacing="1.5">CONTEST RATING</text>
+<text x="32" y="310" font-size="30" fill="#F0F6FC" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-weight="700" id="current-rating">2445</text>
+<text x="132" y="296" font-size="13" fill="#FFA116" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" id="highest-rating">Highest: 2445</text>
+<text x="362" y="296" font-size="12" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" text-anchor="end">11 contests</text>
+<text x="132" y="312" font-size="12" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">Global #2,195 · Top 0.26%</text>
+<line x1="32" y1="336" x2="362" y2="336" stroke="#30363D" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="32" y1="354.67" x2="362" y2="354.67" stroke="#30363D" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="32" y1="373.33" x2="362" y2="373.33" stroke="#30363D" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="32" y1="392" x2="362" y2="392" stroke="#30363D" stroke-width="1" stroke-dasharray="2 4"/>
+<path d="M38.0,385.3 L69.8,386.0 L101.6,378.1 L133.4,374.0 L165.2,368.4 L197.0,362.4 L228.8,358.6 L260.6,354.1 L292.4,349.2 L324.2,344.6 L356.0,342.0" fill="none" stroke="#FFA116" stroke-width="2" stroke-linejoin="round" id="rating-line"/>
+<g id="rating-points">
+<circle cx="38" cy="385.26" r="3" fill="#0D1117" stroke="#FFA116" stroke-width="2"><title>Biweekly Contest 140 (2024-09-28): 1553</title></circle>
+<circle cx="69.8" cy="386" r="3" fill="#0D1117" stroke="#FFA116" stroke-width="2"><title>Weekly Contest 417 (2024-09-29): 1538</title></circle>
+<circle cx="101.6" cy="378.09" r="3" fill="#0D1117" stroke="#FFA116" stroke-width="2"><title>Biweekly Contest 191 (2026-09-12): 1701</title></circle>
+<circle cx="133.4" cy="374.03" r="3" fill="#0D1117" stroke="#FFA116" stroke-width="2"><title>Weekly Contest 519 (2026-09-13): 1785</title></circle>
+<circle cx="165.2" cy="368.39" r="3" fill="#0D1117" stroke="#FFA116" stroke-width="2"><title>Weekly Contest 520 (2026-09-20): 1901</title></circle>
+<circle cx="197" cy="362.42" r="3" fill="#0D1117" stroke="#FFA116" stroke-width="2"><title>Biweekly Contest 192 (2026-09-26): 2024</title></circle>
+<circle cx="228.8" cy="358.56" r="3" fill="#0D1117" stroke="#FFA116" stroke-width="2"><title>Weekly Contest 521 (2026-09-27): 2104</title></circle>
+<circle cx="260.6" cy="354.06" r="3" fill="#0D1117" stroke="#FFA116" stroke-width="2"><title>Biweekly Contest 193 (2026-10-10): 2197</title></circle>
+<circle cx="292.4" cy="349.24" r="3" fill="#0D1117" stroke="#FFA116" stroke-width="2"><title>Biweekly Contest 194 (2026-10-24): 2296</title></circle>
+<circle cx="324.2" cy="344.64" r="3" fill="#0D1117" stroke="#FFA116" stroke-width="2"><title>Biweekly Contest 195 (2026-11-07): 2391</title></circle>
+<circle cx="356" cy="342" r="3" fill="#0D1117" stroke="#FFA116" stroke-width="2"><title>Biweekly Contest 196 (2026-11-21): 2445</title></circle>
+</g>
+<text x="362" y="332" font-size="10" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" text-anchor="end">2445</text>
+<text x="362" y="405" font-size="10" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" text-anchor="end">1538</text>
+<text x="32" y="405" font-size="10" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">Sep 2024 – Nov 2026</text>
+</g>
+<g id="activity">
+<text x="406" y="274" font-size="12" fill="#8B949E" font-family="Segoe UI, Ubuntu, Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="600" letter-spacing="1.5">ACTIVITY (LAST 52 WEEKS)</text>
+<text x="968" y="274" font-size="12" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" text-anchor="end">505 submissions · 361 active days</text>
+<text x="406" y="325.62" font-size="10" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">Mon</text>
+<text x="406" y="346.08" font-size="10" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">Wed</text>
+<text x="406" y="366.54" font-size="10" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">Fri</text>
+<text x="436" y="300" font-size="10" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">Dec</text>
+<text x="476.92" y="300" font-size="10" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">Jan</text>
+<text x="517.85" y="300" font-size="10" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">Feb</text>
+<text x="558.77" y="300" font-size="10" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">Mar</text>
+<text x="609.92" y="300" font-size="10" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">Apr</text>
+<text x="650.85" y="300" font-size="10" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">May</text>
+<text x="702" y="300" font-size="10" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">Jun</text>
+<text x="742.92" y="300" font-size="10" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">Jul</text>
+<text x="783.85" y="300" font-size="10" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">Aug</text>
+<text x="835" y="300" font-size="10" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">Sep</text>
+<text x="875.92" y="300" font-size="10" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">Oct</text>
+<text x="916.85" y="300" font-size="10" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">Nov</text>
+<g id="heatmap-cells">
+<rect x="436" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-07: 1 submission</title></rect>
+<rect x="436" y="318.23" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2025-12-08: 5 submissions</title></rect>
+<rect x="436" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-09: 1 submission</title></rect>
+<rect x="436" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-10: 1 submission</title></rect>
+<rect x="436" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-11: 1 submission</title></rect>
+<rect x="436" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-12: 1 submission</title></rect>
+<rect x="436" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-13: 1 submission</title></rect>
+<rect x="446.23" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-14: 1 submission</title></rect>
+<rect x="446.23" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-15: 1 submission</title></rect>
+<rect x="446.23" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-16: 1 submission</title></rect>
+<rect x="446.23" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-17: 1 submission</title></rect>
+<rect x="446.23" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-18: 1 submission</title></rect>
+<rect x="446.23" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-19: 1 submission</title></rect>
+<rect x="446.23" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-20: 1 submission</title></rect>
+<rect x="456.46" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-21: 2 submissions</title></rect>
+<rect x="456.46" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-22: 1 submission</title></rect>
+<rect x="456.46" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-23: 1 submission</title></rect>
+<rect x="456.46" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-24: 1 submission</title></rect>
+<rect x="456.46" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-25: 1 submission</title></rect>
+<rect x="456.46" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-26: 1 submission</title></rect>
+<rect x="456.46" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-27: 1 submission</title></rect>
+<rect x="466.69" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-28: 1 submission</title></rect>
+<rect x="466.69" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-29: 1 submission</title></rect>
+<rect x="466.69" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-30: 1 submission</title></rect>
+<rect x="466.69" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2025-12-31: 1 submission</title></rect>
+<rect x="466.69" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-01: 1 submission</title></rect>
+<rect x="466.69" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-02: 1 submission</title></rect>
+<rect x="466.69" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-03: 1 submission</title></rect>
+<rect x="476.92" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-04: 1 submission</title></rect>
+<rect x="476.92" y="318.23" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2026-01-05: 3 submissions</title></rect>
+<rect x="476.92" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-06: 2 submissions</title></rect>
+<rect x="476.92" y="338.69" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2026-01-07: 3 submissions</title></rect>
+<rect x="476.92" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-08: 1 submission</title></rect>
+<rect x="476.92" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-09: 1 submission</title></rect>
+<rect x="476.92" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-10: 1 submission</title></rect>
+<rect x="487.15" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-11: 1 submission</title></rect>
+<rect x="487.15" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-12: 1 submission</title></rect>
+<rect x="487.15" y="328.46" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2026-01-13: 4 submissions</title></rect>
+<rect x="487.15" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-14: 1 submission</title></rect>
+<rect x="487.15" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-15: 1 submission</title></rect>
+<rect x="487.15" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-16: 1 submission</title></rect>
+<rect x="487.15" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-17: 1 submission</title></rect>
+<rect x="497.38" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-18: 1 submission</title></rect>
+<rect x="497.38" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-19: 1 submission</title></rect>
+<rect x="497.38" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-20: 1 submission</title></rect>
+<rect x="497.38" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-21: 1 submission</title></rect>
+<rect x="497.38" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-22: 1 submission</title></rect>
+<rect x="497.38" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-23: 1 submission</title></rect>
+<rect x="497.38" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-24: 1 submission</title></rect>
+<rect x="507.62" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-25: 1 submission</title></rect>
+<rect x="507.62" y="318.23" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2026-01-26: 3 submissions</title></rect>
+<rect x="507.62" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-27: 1 submission</title></rect>
+<rect x="507.62" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-28: 1 submission</title></rect>
+<rect x="507.62" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-29: 1 submission</title></rect>
+<rect x="507.62" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-30: 1 submission</title></rect>
+<rect x="507.62" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-01-31: 1 submission</title></rect>
+<rect x="517.85" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-01: 2 submissions</title></rect>
+<rect x="517.85" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-02: 1 submission</title></rect>
+<rect x="517.85" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-03: 1 submission</title></rect>
+<rect x="517.85" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-04: 1 submission</title></rect>
+<rect x="517.85" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-05: 1 submission</title></rect>
+<rect x="517.85" y="359.15" width="8.39" height="8.39" rx="2" fill="#26A641"><title>2026-02-06: 6 submissions</title></rect>
+<rect x="517.85" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-07: 1 submission</title></rect>
+<rect x="528.08" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-08: 1 submission</title></rect>
+<rect x="528.08" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-09: 1 submission</title></rect>
+<rect x="528.08" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-10: 2 submissions</title></rect>
+<rect x="528.08" y="338.69" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2026-02-11: 3 submissions</title></rect>
+<rect x="528.08" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-12: 2 submissions</title></rect>
+<rect x="528.08" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-13: 2 submissions</title></rect>
+<rect x="528.08" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-14: 1 submission</title></rect>
+<rect x="538.31" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-15: 2 submissions</title></rect>
+<rect x="538.31" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-16: 1 submission</title></rect>
+<rect x="538.31" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-17: 1 submission</title></rect>
+<rect x="538.31" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-18: 1 submission</title></rect>
+<rect x="538.31" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-19: 1 submission</title></rect>
+<rect x="538.31" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-20: 1 submission</title></rect>
+<rect x="538.31" y="369.38" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2026-02-21: 5 submissions</title></rect>
+<rect x="548.54" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-22: 1 submission</title></rect>
+<rect x="548.54" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-23: 1 submission</title></rect>
+<rect x="548.54" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-24: 2 submissions</title></rect>
+<rect x="548.54" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-25: 1 submission</title></rect>
+<rect x="548.54" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-26: 1 submission</title></rect>
+<rect x="548.54" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-27: 1 submission</title></rect>
+<rect x="548.54" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-02-28: 1 submission</title></rect>
+<rect x="558.77" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-01: 1 submission</title></rect>
+<rect x="558.77" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-02: 1 submission</title></rect>
+<rect x="558.77" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-03: 1 submission</title></rect>
+<rect x="558.77" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-04: 1 submission</title></rect>
+<rect x="558.77" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-05: 1 submission</title></rect>
+<rect x="558.77" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-06: 2 submissions</title></rect>
+<rect x="558.77" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-07: 1 submission</title></rect>
+<rect x="569" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-08: 1 submission</title></rect>
+<rect x="569" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-09: 1 submission</title></rect>
+<rect x="569" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-10: 1 submission</title></rect>
+<rect x="569" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-11: 1 submission</title></rect>
+<rect x="569" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-12: 1 submission</title></rect>
+<rect x="569" y="359.15" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2026-03-13: 3 submissions</title></rect>
+<rect x="569" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-14: 1 submission</title></rect>
+<rect x="579.23" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-15: 1 submission</title></rect>
+<rect x="579.23" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-16: 1 submission</title></rect>
+<rect x="579.23" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-17: 1 submission</title></rect>
+<rect x="579.23" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-18: 1 submission</title></rect>
+<rect x="579.23" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-19: 2 submissions</title></rect>
+<rect x="579.23" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-20: 1 submission</title></rect>
+<rect x="579.23" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-21: 1 submission</title></rect>
+<rect x="589.46" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-22: 1 submission</title></rect>
+<rect x="589.46" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-23: 2 submissions</title></rect>
+<rect x="589.46" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-24: 2 submissions</title></rect>
+<rect x="589.46" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-25: 1 submission</title></rect>
+<rect x="589.46" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-26: 1 submission</title></rect>
+<rect x="589.46" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-27: 1 submission</title></rect>
+<rect x="589.46" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-28: 1 submission</title></rect>
+<rect x="599.69" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-29: 1 submission</title></rect>
+<rect x="599.69" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-30: 1 submission</title></rect>
+<rect x="599.69" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-03-31: 1 submission</title></rect>
+<rect x="599.69" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-01: 1 submission</title></rect>
+<rect x="599.69" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-02: 1 submission</title></rect>
+<rect x="599.69" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-03: 1 submission</title></rect>
+<rect x="599.69" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-04: 1 submission</title></rect>
+<rect x="609.92" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-05: 1 submission</title></rect>
+<rect x="609.92" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-06: 1 submission</title></rect>
+<rect x="609.92" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-07: 1 submission</title></rect>
+<rect x="609.92" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-08: 1 submission</title></rect>
+<rect x="609.92" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-09: 1 submission</title></rect>
+<rect x="609.92" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-10: 2 submissions</title></rect>
+<rect x="609.92" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-11: 2 submissions</title></rect>
+<rect x="620.15" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-12: 1 submission</title></rect>
+<rect x="620.15" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-13: 1 submission</title></rect>
+<rect x="620.15" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-14: 1 submission</title></rect>
+<rect x="620.15" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-15: 1 submission</title></rect>
+<rect x="620.15" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-16: 1 submission</title></rect>
+<rect x="620.15" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-17: 1 submission</title></rect>
+<rect x="620.15" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-18: 2 submissions</title></rect>
+<rect x="630.38" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-19: 1 submission</title></rect>
+<rect x="630.38" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-20: 1 submission</title></rect>
+<rect x="630.38" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-21: 1 submission</title></rect>
+<rect x="630.38" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-22: 1 submission</title></rect>
+<rect x="630.38" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-23: 2 submissions</title></rect>
+<rect x="630.38" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-24: 1 submission</title></rect>
+<rect x="630.38" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-25: 1 submission</title></rect>
+<rect x="640.62" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-26: 1 submission</title></rect>
+<rect x="640.62" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-27: 1 submission</title></rect>
+<rect x="640.62" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-28: 1 submission</title></rect>
+<rect x="640.62" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-29: 1 submission</title></rect>
+<rect x="640.62" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-04-30: 1 submission</title></rect>
+<rect x="640.62" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-01: 1 submission</title></rect>
+<rect x="640.62" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-02: 1 submission</title></rect>
+<rect x="650.85" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-03: 2 submissions</title></rect>
+<rect x="650.85" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-04: 1 submission</title></rect>
+<rect x="650.85" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-05: 1 submission</title></rect>
+<rect x="650.85" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-06: 1 submission</title></rect>
+<rect x="650.85" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-07: 1 submission</title></rect>
+<rect x="650.85" y="359.15" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2026-05-08: 3 submissions</title></rect>
+<rect x="650.85" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-09: 1 submission</title></rect>
+<rect x="661.08" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-10: 1 submission</title></rect>
+<rect x="661.08" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-11: 2 submissions</title></rect>
+<rect x="661.08" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-12: 1 submission</title></rect>
+<rect x="661.08" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-13: 2 submissions</title></rect>
+<rect x="661.08" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-14: 1 submission</title></rect>
+<rect x="661.08" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-15: 2 submissions</title></rect>
+<rect x="661.08" y="369.38" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2026-05-16: 3 submissions</title></rect>
+<rect x="671.31" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-17: 1 submission</title></rect>
+<rect x="671.31" y="318.23" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2026-05-18: 3 submissions</title></rect>
+<rect x="671.31" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-19: 1 submission</title></rect>
+<rect x="671.31" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-20: 2 submissions</title></rect>
+<rect x="671.31" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-21: 1 submission</title></rect>
+<rect x="671.31" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-22: 1 submission</title></rect>
+<rect x="671.31" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-23: 1 submission</title></rect>
+<rect x="681.54" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-24: 1 submission</title></rect>
+<rect x="681.54" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-25: 1 submission</title></rect>
+<rect x="681.54" y="328.46" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2026-05-26: 4 submissions</title></rect>
+<rect x="681.54" y="338.69" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2026-05-27: 3 submissions</title></rect>
+<rect x="681.54" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-28: 1 submission</title></rect>
+<rect x="681.54" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-29: 1 submission</title></rect>
+<rect x="681.54" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-05-30: 1 submission</title></rect>
+<rect x="691.77" y="308" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2026-05-31: 3 submissions</title></rect>
+<rect x="691.77" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-01: 1 submission</title></rect>
+<rect x="691.77" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-02: 1 submission</title></rect>
+<rect x="691.77" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-03: 1 submission</title></rect>
+<rect x="691.77" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-04: 1 submission</title></rect>
+<rect x="691.77" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-05: 1 submission</title></rect>
+<rect x="691.77" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-06: 1 submission</title></rect>
+<rect x="702" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-07: 1 submission</title></rect>
+<rect x="702" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-08: 1 submission</title></rect>
+<rect x="702" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-09: 2 submissions</title></rect>
+<rect x="702" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-10: 1 submission</title></rect>
+<rect x="702" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-11: 1 submission</title></rect>
+<rect x="702" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-12: 2 submissions</title></rect>
+<rect x="702" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-13: 1 submission</title></rect>
+<rect x="712.23" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-14: 1 submission</title></rect>
+<rect x="712.23" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-15: 2 submissions</title></rect>
+<rect x="712.23" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-16: 2 submissions</title></rect>
+<rect x="712.23" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-17: 1 submission</title></rect>
+<rect x="712.23" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-18: 1 submission</title></rect>
+<rect x="712.23" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-19: 1 submission</title></rect>
+<rect x="712.23" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-20: 1 submission</title></rect>
+<rect x="722.46" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-21: 1 submission</title></rect>
+<rect x="722.46" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-22: 2 submissions</title></rect>
+<rect x="722.46" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-23: 1 submission</title></rect>
+<rect x="722.46" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-24: 1 submission</title></rect>
+<rect x="722.46" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-25: 1 submission</title></rect>
+<rect x="722.46" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-26: 1 submission</title></rect>
+<rect x="722.46" y="369.38" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2026-06-27: 4 submissions</title></rect>
+<rect x="732.69" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-28: 1 submission</title></rect>
+<rect x="732.69" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-29: 1 submission</title></rect>
+<rect x="732.69" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-06-30: 1 submission</title></rect>
+<rect x="732.69" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-01: 1 submission</title></rect>
+<rect x="732.69" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-02: 1 submission</title></rect>
+<rect x="732.69" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-03: 1 submission</title></rect>
+<rect x="732.69" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-04: 1 submission</title></rect>
+<rect x="742.92" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-05: 1 submission</title></rect>
+<rect x="742.92" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-06: 2 submissions</title></rect>
+<rect x="742.92" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-07: 1 submission</title></rect>
+<rect x="742.92" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-08: 1 submission</title></rect>
+<rect x="742.92" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-09: 1 submission</title></rect>
+<rect x="742.92" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-10: 1 submission</title></rect>
+<rect x="742.92" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-11: 1 submission</title></rect>
+<rect x="753.15" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-12: 1 submission</title></rect>
+<rect x="753.15" y="318.23" width="8.39" height="8.39" rx="2" fill="#26A641"><title>2026-07-13: 6 submissions</title></rect>
+<rect x="753.15" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-14: 1 submission</title></rect>
+<rect x="753.15" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-15: 1 submission</title></rect>
+<rect x="753.15" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-16: 1 submission</title></rect>
+<rect x="753.15" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-17: 1 submission</title></rect>
+<rect x="753.15" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-18: 1 submission</title></rect>
+<rect x="763.38" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-19: 2 submissions</title></rect>
+<rect x="763.38" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-20: 1 submission</title></rect>
+<rect x="763.38" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-21: 1 submission</title></rect>
+<rect x="763.38" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-22: 1 submission</title></rect>
+<rect x="763.38" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-23: 1 submission</title></rect>
+<rect x="763.38" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-24: 1 submission</title></rect>
+<rect x="763.38" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-25: 2 submissions</title></rect>
+<rect x="773.62" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-26: 2 submissions</title></rect>
+<rect x="773.62" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-27: 2 submissions</title></rect>
+<rect x="773.62" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-28: 1 submission</title></rect>
+<rect x="773.62" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-29: 1 submission</title></rect>
+<rect x="773.62" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-30: 1 submission</title></rect>
+<rect x="773.62" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-07-31: 1 submission</title></rect>
+<rect x="773.62" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-01: 1 submission</title></rect>
+<rect x="783.85" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-02: 1 submission</title></rect>
+<rect x="783.85" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-03: 1 submission</title></rect>
+<rect x="783.85" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-04: 1 submission</title></rect>
+<rect x="783.85" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-05: 1 submission</title></rect>
+<rect x="783.85" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-06: 1 submission</title></rect>
+<rect x="783.85" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-07: 1 submission</title></rect>
+<rect x="783.85" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-08: 1 submission</title></rect>
+<rect x="794.08" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-09: 1 submission</title></rect>
+<rect x="794.08" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-10: 1 submission</title></rect>
+<rect x="794.08" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-11: 2 submissions</title></rect>
+<rect x="794.08" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-12: 1 submission</title></rect>
+<rect x="794.08" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-13: 1 submission</title></rect>
+<rect x="794.08" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-14: 1 submission</title></rect>
+<rect x="794.08" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-15: 1 submission</title></rect>
+<rect x="804.31" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-16: 1 submission</title></rect>
+<rect x="804.31" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-17: 1 submission</title></rect>
+<rect x="804.31" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-18: 1 submission</title></rect>
+<rect x="804.31" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-19: 1 submission</title></rect>
+<rect x="804.31" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-20: 1 submission</title></rect>
+<rect x="804.31" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-21: 1 submission</title></rect>
+<rect x="804.31" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-22: 1 submission</title></rect>
+<rect x="814.54" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-23: 2 submissions</title></rect>
+<rect x="814.54" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-24: 1 submission</title></rect>
+<rect x="814.54" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-25: 1 submission</title></rect>
+<rect x="814.54" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-26: 1 submission</title></rect>
+<rect x="814.54" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-27: 1 submission</title></rect>
+<rect x="814.54" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-28: 1 submission</title></rect>
+<rect x="814.54" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-29: 1 submission</title></rect>
+<rect x="824.77" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-30: 1 submission</title></rect>
+<rect x="824.77" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-08-31: 1 submission</title></rect>
+<rect x="824.77" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-01: 1 submission</title></rect>
+<rect x="824.77" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-02: 1 submission</title></rect>
+<rect x="824.77" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-03: 1 submission</title></rect>
+<rect x="824.77" y="359.15" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2026-09-04: 3 submissions</title></rect>
+<rect x="824.77" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-05: 1 submission</title></rect>
+<rect x="835" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-06: 1 submission</title></rect>
+<rect x="835" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-07: 1 submission</title></rect>
+<rect x="835" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-08: 1 submission</title></rect>
+<rect x="835" y="338.69" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2026-09-09: 3 submissions</title></rect>
+<rect x="835" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-10: 1 submission</title></rect>
+<rect x="835" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-11: 1 submission</title></rect>
+<rect x="835" y="369.38" width="8.39" height="8.39" rx="2" fill="#26A641"><title>2026-09-12: 6 submissions</title></rect>
+<rect x="845.23" y="308" width="8.39" height="8.39" rx="2" fill="#26A641"><title>2026-09-13: 8 submissions</title></rect>
+<rect x="845.23" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-14: 1 submission</title></rect>
+<rect x="845.23" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-15: 2 submissions</title></rect>
+<rect x="845.23" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-16: 1 submission</title></rect>
+<rect x="845.23" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-17: 1 submission</title></rect>
+<rect x="845.23" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-18: 2 submissions</title></rect>
+<rect x="845.23" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-19: 2 submissions</title></rect>
+<rect x="855.46" y="308" width="8.39" height="8.39" rx="2" fill="#26A641"><title>2026-09-20: 7 submissions</title></rect>
+<rect x="855.46" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-21: 1 submission</title></rect>
+<rect x="855.46" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-22: 1 submission</title></rect>
+<rect x="855.46" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-23: 1 submission</title></rect>
+<rect x="855.46" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-24: 1 submission</title></rect>
+<rect x="855.46" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-25: 1 submission</title></rect>
+<rect x="855.46" y="369.38" width="8.39" height="8.39" rx="2" fill="#26A641"><title>2026-09-26: 6 submissions</title></rect>
+<rect x="865.69" y="308" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2026-09-27: 5 submissions</title></rect>
+<rect x="865.69" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-28: 1 submission</title></rect>
+<rect x="865.69" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-29: 1 submission</title></rect>
+<rect x="865.69" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-09-30: 1 submission</title></rect>
+<rect x="865.69" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-01: 2 submissions</title></rect>
+<rect x="865.69" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-02: 1 submission</title></rect>
+<rect x="865.69" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-03: 1 submission</title></rect>
+<rect x="875.92" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-04: 1 submission</title></rect>
+<rect x="875.92" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-05: 2 submissions</title></rect>
+<rect x="875.92" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-06: 2 submissions</title></rect>
+<rect x="875.92" y="338.69" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2026-10-07: 4 submissions</title></rect>
+<rect x="875.92" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-08: 1 submission</title></rect>
+<rect x="875.92" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-09: 1 submission</title></rect>
+<rect x="875.92" y="369.38" width="8.39" height="8.39" rx="2" fill="#26A641"><title>2026-10-10: 7 submissions</title></rect>
+<rect x="886.15" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-11: 1 submission</title></rect>
+<rect x="886.15" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-12: 1 submission</title></rect>
+<rect x="886.15" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-13: 1 submission</title></rect>
+<rect x="886.15" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-14: 1 submission</title></rect>
+<rect x="886.15" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-15: 1 submission</title></rect>
+<rect x="886.15" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-16: 1 submission</title></rect>
+<rect x="886.15" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-17: 1 submission</title></rect>
+<rect x="896.38" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-18: 1 submission</title></rect>
+<rect x="896.38" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-19: 1 submission</title></rect>
+<rect x="896.38" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-20: 1 submission</title></rect>
+<rect x="896.38" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-21: 1 submission</title></rect>
+<rect x="896.38" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-22: 1 submission</title></rect>
+<rect x="896.38" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-23: 2 submissions</title></rect>
+<rect x="896.38" y="369.38" width="8.39" height="8.39" rx="2" fill="#26A641"><title>2026-10-24: 6 submissions</title></rect>
+<rect x="906.62" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-25: 1 submission</title></rect>
+<rect x="906.62" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-26: 1 submission</title></rect>
+<rect x="906.62" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-27: 1 submission</title></rect>
+<rect x="906.62" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-28: 1 submission</title></rect>
+<rect x="906.62" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-29: 1 submission</title></rect>
+<rect x="906.62" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-30: 1 submission</title></rect>
+<rect x="906.62" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-10-31: 1 submission</title></rect>
+<rect x="916.85" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-01: 1 submission</title></rect>
+<rect x="916.85" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-02: 1 submission</title></rect>
+<rect x="916.85" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-03: 1 submission</title></rect>
+<rect x="916.85" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-04: 1 submission</title></rect>
+<rect x="916.85" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-05: 1 submission</title></rect>
+<rect x="916.85" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-06: 1 submission</title></rect>
+<rect x="916.85" y="369.38" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2026-11-07: 5 submissions</title></rect>
+<rect x="927.08" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-08: 1 submission</title></rect>
+<rect x="927.08" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-09: 1 submission</title></rect>
+<rect x="927.08" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-10: 1 submission</title></rect>
+<rect x="927.08" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-11: 1 submission</title></rect>
+<rect x="927.08" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-12: 1 submission</title></rect>
+<rect x="927.08" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-13: 1 submission</title></rect>
+<rect x="927.08" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-14: 1 submission</title></rect>
+<rect x="937.31" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-15: 1 submission</title></rect>
+<rect x="937.31" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-16: 1 submission</title></rect>
+<rect x="937.31" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-17: 1 submission</title></rect>
+<rect x="937.31" y="338.69" width="8.39" height="8.39" rx="2" fill="#006D32"><title>2026-11-18: 3 submissions</title></rect>
+<rect x="937.31" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-19: 1 submission</title></rect>
+<rect x="937.31" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-20: 1 submission</title></rect>
+<rect x="937.31" y="369.38" width="8.39" height="8.39" rx="2" fill="#26A641"><title>2026-11-21: 6 submissions</title></rect>
+<rect x="947.54" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-22: 1 submission</title></rect>
+<rect x="947.54" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-23: 1 submission</title></rect>
+<rect x="947.54" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-24: 1 submission</title></rect>
+<rect x="947.54" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-25: 2 submissions</title></rect>
+<rect x="947.54" y="348.92" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-26: 1 submission</title></rect>
+<rect x="947.54" y="359.15" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-27: 1 submission</title></rect>
+<rect x="947.54" y="369.38" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-28: 1 submission</title></rect>
+<rect x="957.77" y="308" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-29: 1 submission</title></rect>
+<rect x="957.77" y="318.23" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-11-30: 1 submission</title></rect>
+<rect x="957.77" y="328.46" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-12-01: 1 submission</title></rect>
+<rect x="957.77" y="338.69" width="8.39" height="8.39" rx="2" fill="#0E4429"><title>2026-12-02: 1 submission</title></rect>
+<rect x="957.77" y="348.92" width="8.39" height="8.39" rx="2" fill="#161B22"><title>2026-12-03: 0 submissions</title></rect>
+</g>
+<text x="436" y="401.62" font-size="11" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">Max streak: 365 days</text>
+<text x="862" y="401.62" font-size="10" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" text-anchor="end">Less</text>
+<rect x="868" y="393.62" width="10" height="10" rx="2" fill="#161B22"/>
+<rect x="882" y="393.62" width="10" height="10" rx="2" fill="#0E4429"/>
+<rect x="896" y="393.62" width="10" height="10" rx="2" fill="#006D32"/>
+<rect x="910" y="393.62" width="10" height="10" rx="2" fill="#26A641"/>
+<rect x="924" y="393.62" width="10" height="10" rx="2" fill="#39D353"/>
+<text x="940" y="401.62" font-size="10" fill="#8B949E" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">More</text>
+</g>
+</svg>
