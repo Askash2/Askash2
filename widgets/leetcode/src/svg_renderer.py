@@ -61,6 +61,25 @@ def progress_bar(x, y, w, h, progress, color) -> str:
     return out
 
 
+BADGE_COLORS = {"knight": "#5CA8E0", "guardian": "#FFA116"}
+
+
+def badge_emblem(x, y, size, color) -> str:
+    """Vector shield emblem. Pure paths: GitHub's CSP blocks <image> inside SVGs."""
+    s = size / 40
+    def p(*pts):
+        return " ".join(f"{'M' if i == 0 else 'L'}{x + px * s:.1f},{y + py * s:.1f}"
+                        for i, (px, py) in enumerate(pts)) + " Z"
+    shield = p((20, 1), (37, 7), (35, 24), (20, 39), (5, 24), (3, 7))
+    inner = p((20, 6), (32, 10.5), (30.5, 23), (20, 33.5), (9.5, 23), (8, 10.5))
+    star = p(*[(20 + r * math.sin(a), 19 - r * math.cos(a))
+               for k in range(10)
+               for a, r in [(k * 3.14159265 / 5, 8 if k % 2 == 0 else 3.4)]])
+    return (f'<path d="{shield}" fill="{color}"/>'
+            f'<path d="{inner}" fill="{BG}" fill-opacity="0.85"/>'
+            f'<path d="{star}" fill="{color}"/>')
+
+
 def chart_points(ratings, left, top, width, height) -> list[tuple[float, float]]:
     n = len(ratings)
     if n == 0:
@@ -138,16 +157,16 @@ def _solved(d, width) -> list[str]:
 def _contest(d, x, y, w, h) -> list[str]:
     c = d["contest"]
     out = ['<g id="contest">', text(x, y, "CONTEST RATING", 12, MUTED, SANS, "600", letter_spacing="1.5")]
-    badge = c.get("badge") or {}
-    icon = badge.get("icon")
-    shift = 46 if icon else 0
-    if badge.get("name"):
-        out.append(f'<g id="contest-badge"><title>{escape(badge["name"])} contest badge</title>')
-        out.append(text(x + w, y, badge["name"].upper(), 12, ORANGE, SANS, "700",
+    badge = c.get("badge")
+    shift = 0
+    if badge:
+        color = BADGE_COLORS.get(badge.lower(), ORANGE)
+        out.append(f'<g id="contest-badge"><title>{escape(badge)} contest badge</title>')
+        out.append(badge_emblem(x, y + 8, 38, color))
+        out.append(text(x + w, y, badge.upper(), 12, color, SANS, "700",
                         anchor="end", letter_spacing="1.5"))
-        if icon:
-            out.append(f'<image {_attrs(x=float(x), y=float(y + 8), width=38, height=38, href=icon)}/>')
         out.append("</g>")
+        shift = 46
     out.append(text(x + shift, y + 36, _fmt_rating(c["rating"]), 30, TEXT, MONO, "700", id="current-rating"))
     meta = [f"Highest: {_fmt_rating(c['highest'])}"]
     if c.get("global_ranking"):

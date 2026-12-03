@@ -68,15 +68,12 @@ class RenderTests(unittest.TestCase):
 
     def test_contest_badge(self):
         data = card(history=HISTORY)
-        data["contest"]["badge"] = {"name": "Knight", "icon": "data:image/png;base64,AAAA"}
-        root = ET.fromstring(render_svg(data))
-        badge = find(root, "contest-badge")
+        data["contest"]["badge"] = "Knight"
+        svg = render_svg(data)
+        self.assertNotIn("<image", svg)  # GitHub CSP blocks embedded images
+        badge = find(ET.fromstring(svg), "contest-badge")
         self.assertIn("KNIGHT", ET.tostring(badge, encoding="unicode"))
-        self.assertEqual(badge.find(NS + "image").get("href"), "data:image/png;base64,AAAA")
-        # text-only fallback when icon download failed
-        data["contest"]["badge"] = {"name": "Knight", "icon": None}
-        badge = find(ET.fromstring(render_svg(data)), "contest-badge")
-        self.assertIsNone(badge.find(NS + "image"))
+        self.assertGreaterEqual(len(badge.findall(NS + "path")), 3)
         # no badge at all
         self.assertIsNone(find(self.root, "contest-badge"))
 
