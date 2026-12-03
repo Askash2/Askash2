@@ -66,6 +66,18 @@ class NormalizeTests(unittest.TestCase):
         self.assertEqual(raw["ranking"], 35775)
         self.assertEqual(raw["solved"]["Medium"], 534)
 
+    def test_contest_badge(self):
+        body = mock_response()
+        body["data"]["userContestRanking"]["badge"] = {"name": "Knight"}
+        body["data"]["matchedUser"]["badges"] = [
+            {"name": "Submission Badge", "icon": "https://x/lg365.png"},
+            {"name": "Knight", "icon": "/static/images/badges/knight.png"},
+        ]
+        raw = leetcode_api.normalize_response(body, [])
+        self.assertEqual(raw["contest"]["badge"],
+                         {"name": "Knight", "icon_url": "https://leetcode.com/static/images/badges/knight.png"})
+        self.assertIsNone(leetcode_api.normalize_response(mock_response(), [])["contest"]["badge"])
+
     def test_missing_user(self):
         body = mock_response(user=False, errors=[{"message": "That user does not exist."}])
         with self.assertRaises(leetcode_api.UserNotFoundError):

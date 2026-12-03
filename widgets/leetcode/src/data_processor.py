@@ -128,6 +128,7 @@ def build_card_data(raw: dict, today: date | None = None, weeks: int = 52) -> di
             "global_ranking": contest.get("global_ranking"),
             "top_percentage": contest.get("top_percentage"),
             "attended": contest.get("attended_count") or len(history),
+            "badge": contest.get("badge"),
             "history": history,
         },
         "activity": process_activity_calendar(raw.get("calendar") or {}, today, weeks),

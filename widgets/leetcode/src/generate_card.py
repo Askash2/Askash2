@@ -42,6 +42,7 @@ def write_atomic(path: str, content: str) -> None:
             f.write(content)
         with open(tmp, encoding="utf-8") as f:
             validate_svg(f.read())
+        os.chmod(tmp, 0o644)
         os.replace(tmp, path)
     except BaseException:
         if os.path.exists(tmp):

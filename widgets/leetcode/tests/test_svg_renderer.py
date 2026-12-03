@@ -66,6 +66,20 @@ class RenderTests(unittest.TestCase):
         root = ET.fromstring(render_svg(data))
         self.assertEqual(find(root, "username").text, 'a<b>&"c')
 
+    def test_contest_badge(self):
+        data = card(history=HISTORY)
+        data["contest"]["badge"] = {"name": "Knight", "icon": "data:image/png;base64,AAAA"}
+        root = ET.fromstring(render_svg(data))
+        badge = find(root, "contest-badge")
+        self.assertIn("KNIGHT", ET.tostring(badge, encoding="unicode"))
+        self.assertEqual(badge.find(NS + "image").get("href"), "data:image/png;base64,AAAA")
+        # text-only fallback when icon download failed
+        data["contest"]["badge"] = {"name": "Knight", "icon": None}
+        badge = find(ET.fromstring(render_svg(data)), "contest-badge")
+        self.assertIsNone(badge.find(NS + "image"))
+        # no badge at all
+        self.assertIsNone(find(self.root, "contest-badge"))
+
     def test_chart_edge_cases(self):
         self.assertEqual(chart_points([], 0, 0, 100, 50), [])
         self.assertEqual(chart_points([1500], 0, 0, 100, 50), [(50, 25)])

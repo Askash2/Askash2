@@ -7,6 +7,7 @@ before being handed to the rest of the application. Any problem is raised as
 
 from __future__ import annotations
 
+import base64
 import json
 import os
 import time
@@ -38,6 +39,11 @@ query userProfileCard($username: String!) {
     profile {
       ranking
     }
+    badges {
+      name
+      displayName
+      icon
+    }
     submitStatsGlobal {
       acSubmissionNum {
         difficulty
@@ -53,6 +59,9 @@ query userProfileCard($username: String!) {
   }
   userContestRanking(username: $username) {
     attendedContestsCount
+    badge {
+      name
+    }
     rating
     globalRanking
     totalParticipants
@@ -252,6 +261,7 @@ def normalize_response(body: dict, years: list[int]) -> dict:
                 "total_participants": contest.get("totalParticipants"),
                 "top_percentage": contest.get("topPercentage"),
                 "attended_count": contest.get("attendedContestsCount"),
+                "badge": _contest_badge(contest, user),
             }
             if isinstance(contest, dict)
             else None
@@ -263,6 +273,42 @@ def normalize_response(body: dict, years: list[int]) -> dict:
             "total_active_days": calendar_obj.get("totalActiveDays"),
         },
     }
+
+
+def _contest_badge(contest: dict, user: dict) -> dict | None:
+    """Current contest badge (Knight / Guardian) with its icon URL, if any."""
+    badge = contest.get("badge")
+    name = badge.get("name") if isinstance(badge, dict) else None
+    if not name:
+        return None
+    icon = None
+    for b in user.get("badges") or []:
+        if isinstance(b, dict) and b.get("name") == name and b.get("icon"):
+            icon = b["icon"]
+            break
+    if icon and icon.startswith("/"):
+        icon = "https://leetcode.com" + icon
+    return {"name": str(name), "icon_url": icon}
+
+
+def fetch_icon_data_uri(url: str, timeout: float = DEFAULT_TIMEOUT) -> str | None:
+    """Download a badge icon and return it as a data URI.
+
+    GitHub serves README images through a proxy that does not load external
+    resources referenced inside an SVG, so the icon must be embedded. Failure is
+    not fatal: the card falls back to a text-only badge.
+    """
+    if not url.startswith("https://"):
+        return None
+    try:
+        resp = requests.get(url, headers={"User-Agent": HEADERS["User-Agent"]}, timeout=timeout)
+    except requests.RequestException:
+        return None
+    ctype = resp.headers.get("Content-Type", "").split(";")[0].strip()
+    if resp.status_code != 200 or ctype not in ("image/png", "image/svg+xml", "image/webp") \
+            or len(resp.content) > 512 * 1024:
+        return None
+    return f"data:{ctype};base64," + base64.b64encode(resp.content).decode("ascii")
 
 
 def fetch_profile(
@@ -277,4 +323,8 @@ def fetch_profile(
     years = _calendar_years(today, weeks)
     payload = {"query": build_query(years), "variables": {"username": username}}
     session = session or requests.Session()
-    return normalize_response(_post(payload, timeout, session), years)
+    raw = normalize_response(_post(payload, timeout, session), years)
+    badge = (raw.get("contest") or {}).get("badge")
+    if badge and badge.get("icon_url"):
+        badge["icon"] = fetch_icon_data_uri(badge["icon_url"], timeout)
+    return raw

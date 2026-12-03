@@ -138,15 +138,25 @@ def _solved(d, width) -> list[str]:
 def _contest(d, x, y, w, h) -> list[str]:
     c = d["contest"]
     out = ['<g id="contest">', text(x, y, "CONTEST RATING", 12, MUTED, SANS, "600", letter_spacing="1.5")]
-    out.append(text(x, y + 36, _fmt_rating(c["rating"]), 30, TEXT, MONO, "700", id="current-rating"))
+    badge = c.get("badge") or {}
+    icon = badge.get("icon")
+    shift = 46 if icon else 0
+    if badge.get("name"):
+        out.append(f'<g id="contest-badge"><title>{escape(badge["name"])} contest badge</title>')
+        out.append(text(x + w, y, badge["name"].upper(), 12, ORANGE, SANS, "700",
+                        anchor="end", letter_spacing="1.5"))
+        if icon:
+            out.append(f'<image {_attrs(x=float(x), y=float(y + 8), width=38, height=38, href=icon)}/>')
+        out.append("</g>")
+    out.append(text(x + shift, y + 36, _fmt_rating(c["rating"]), 30, TEXT, MONO, "700", id="current-rating"))
     meta = [f"Highest: {_fmt_rating(c['highest'])}"]
     if c.get("global_ranking"):
         meta.append(f"Global #{_fmt_int(c['global_ranking'])}")
     if c.get("top_percentage") is not None:
         meta.append(f"Top {c['top_percentage']}%")
-    out.append(text(x + 100, y + 22, meta[0], 13, ORANGE, MONO, id="highest-rating"))
-    out.append(text(x + w, y + 22, f"{c['attended']} contests", 12, MUTED, MONO, anchor="end"))
-    out.append(text(x + 100, y + 38, " · ".join(meta[1:]), 12, MUTED, MONO))
+    mx = x + shift + 92
+    out.append(text(mx, y + 22, meta[0], 13, ORANGE, MONO, id="highest-rating"))
+    out.append(text(mx, y + 38, " · ".join(meta[1:]), 12, MUTED, MONO))
 
     cy, ch = y + 62, h - 62 - 18
     history = c["history"]
@@ -175,7 +185,7 @@ def _contest(d, x, y, w, h) -> list[str]:
             out.append(text(x + w, cy + ch + 13, _fmt_rating(lo), 10, MUTED, MONO, anchor="end"))
         first = datetime.fromtimestamp(history[0]["timestamp"], timezone.utc).strftime("%b %Y")
         last = datetime.fromtimestamp(history[-1]["timestamp"], timezone.utc).strftime("%b %Y")
-        out.append(text(x, cy + ch + 13, first if len(history) == 1 else f"{first} – {last}", 10, MUTED, MONO))
+        out.append(text(x, cy + ch + 13, (first if len(history) == 1 else f"{first} – {last}") + f" · {c['attended']} contests", 10, MUTED, MONO))
     out.append("</g>")
     return out
 
