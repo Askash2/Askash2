@@ -16,6 +16,7 @@ import sys
 import tempfile
 import xml.etree.ElementTree as ET
 
+from .badge_icon import fetch_badge_rects
 from .data_processor import build_card_data
 from .leetcode_api import LeetCodeAPIError, fetch_profile
 from .svg_renderer import render_svg
@@ -54,6 +55,8 @@ def main() -> int:
     try:
         raw = fetch_profile(USERNAME, weeks=ACTIVITY_WEEKS)
         data = build_card_data(raw, weeks=ACTIVITY_WEEKS)
+        if data["contest"].get("badge"):
+            data["contest"]["badge_icon"] = fetch_badge_rects(data["contest"]["badge"])
         svg = render_svg(data, CARD_WIDTH, CARD_HEIGHT)
         validate_svg(svg)
         write_atomic(OUTPUT_PATH, svg)

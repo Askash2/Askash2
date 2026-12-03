@@ -61,7 +61,7 @@ def progress_bar(x, y, w, h, progress, color) -> str:
     return out
 
 
-BADGE_COLORS = {"knight": "#5CA8E0", "guardian": "#FFA116"}
+BADGE_COLORS = {"knight": "#7FB3D5", "guardian": "#6FA8E8"}
 
 
 def badge_emblem(x, y, size, color) -> str:
@@ -162,7 +162,12 @@ def _contest(d, x, y, w, h) -> list[str]:
     if badge:
         color = BADGE_COLORS.get(badge.lower(), ORANGE)
         out.append(f'<g id="contest-badge"><title>{escape(badge)} contest badge</title>')
-        out.append(badge_emblem(x, y + 8, 38, color))
+        icon = c.get("badge_icon")
+        if icon:
+            out.append(f'<g transform="translate({x} {y + 6}) scale({40 / 48:.4f})" '
+                       f'shape-rendering="crispEdges">{icon}</g>')
+        else:
+            out.append(badge_emblem(x, y + 8, 38, color))
         out.append(text(x + w, y, badge.upper(), 12, color, SANS, "700",
                         anchor="end", letter_spacing="1.5"))
         out.append("</g>")
